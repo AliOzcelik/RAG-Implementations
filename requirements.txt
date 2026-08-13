@@ -1,0 +1,38 @@
+# Web
+fastapi
+uvicorn
+python-multipart
+
+# Data
+pydantic
+SQLAlchemy
+python-dotenv
+
+# LangChain
+langchain
+langchain-core
+langchain-chroma
+langchain-community
+langchain-classic
+langchain-ollama
+langchain-text-splitters
+langchain-experimental
+deepagents
+python-docx
+
+# PDF / Vector DB
+pypdf
+chromadb
+rank-bm25
+
+# ML (cross-encoder reranker)
+sentence-transformers
+torch
+transformers
+
+# Ollama client
+ollama
+
+# Eval
+ragas
+datasets
