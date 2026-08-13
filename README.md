@@ -19,7 +19,7 @@ same 4 000-character context budget.
 
 | Metric | No RAG | 500/100 | 1000/200 | 1500/300 | semantic |
 |---|---:|---:|---:|---:|---:|
-| **answer_correctness** | **0.42** | 0.58 | 0.57 | 0.57 | **0.59** |
+| **answer_correctness** | 0.42 | 0.58 | 0.57 | 0.57 | **0.59** |
 | answer_similarity | 0.70 | 0.83 | **0.85** | 0.84 | 0.84 |
 | answer_relevancy | 0.19 | 0.66 | **0.69** | 0.68 | 0.64 |
 | faithfulness | — | 0.95 | 0.94 | **0.98** | 0.92 |
